@@ -1,0 +1,20 @@
+{
+  "name": "testing-practice-new",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test-capitalize": "jest ./functions/capitalize/capitalize.test.js",
+    "test-reverseString": "jest ./functions/reverseString/reverseString.test.js",
+    "test-calculator": "jest ./functions/calculator/calculator.test.js",
+    "test-caesarCipher": "jest ./functions/caesarCipher/caesarCipher.test.js",
+    "test-analyzeArray": "jest ./functions/analyzeArray/analyzeArray.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
